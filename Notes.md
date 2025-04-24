@@ -1,3 +1,7 @@
+4/23
+Get local dev database working (right now dev is creating user in production database) + get vercel database linked up with production database
+
+
 4/2
 double check vibe code in models.py (class meta and user manager code) double check athlete object attributes line up with views.py and models.py. 
 RUN MIGRATIONS
