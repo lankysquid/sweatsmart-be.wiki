@@ -1,3 +1,7 @@
+5/1
+Stefan - local database connected?
+features? 
+
 4/23
 FIRST FIX ERROR - failed: FATAL:  role "default" does not exist - something to do with POSTGRES 
 Get local dev database working (right now dev is creating user in production database) + get vercel database linked up with production database
