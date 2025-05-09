@@ -2,6 +2,8 @@
 Stefan - local database connected?
 features? 
 > test
+*** test
+
 * Should not have to re-authorize to log back in? 
 
 
