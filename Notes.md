@@ -2,6 +2,7 @@
 Stefan - local database connected?
 features? 
 * Add password to database so user doesn't have to re-authorize strava
+* show first last strava workout type when page loads
 
 
 4/23
