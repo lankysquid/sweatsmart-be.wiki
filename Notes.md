@@ -1,9 +1,7 @@
 5/1
 Stefan - local database connected?
 features? 
-*** test
-
-* Should not have to re-authorize to log back in? 
+* Add password to database so user doesn't have to re-authorize strava
 
 
 4/23
