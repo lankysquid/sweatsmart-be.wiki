@@ -1,6 +1,7 @@
 5/1
 Stefan - local database connected?
 features? 
+Should not have to re-authorize to log back in? 
 
 4/23
 FIRST FIX ERROR - failed: FATAL:  role "default" does not exist - something to do with POSTGRES 
