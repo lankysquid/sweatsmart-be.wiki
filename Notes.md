@@ -1,9 +1,10 @@
-5/1
-Stefan - local database connected?
+5/7
 features? 
 * Add password to database so user doesn't have to re-authorize strava
 * show first last strava workout type when page loads
 
+5/1
+Stefan - local database connected?
 
 4/23
 FIRST FIX ERROR - failed: FATAL:  role "default" does not exist - something to do with POSTGRES 
